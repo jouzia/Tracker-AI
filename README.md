@@ -2,7 +2,7 @@
 
 **Status: concept / pre-implementation.** This repository currently documents the idea only; it does not contain a working application, backend, frontend, or tests. Do not treat it as a deployed or functioning product.
 
-## Problem
+## Problem 
 
 Developer workflows split project planning, debugging guidance, and production error monitoring across separate tools. Tracker AI is a proposed developer portal that would bring these workflows into one place.
 
