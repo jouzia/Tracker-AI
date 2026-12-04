@@ -1,4 +1,4 @@
-# Tracker AI — Concept and Architecture Plan
+# Tracker AI — Concept and Architecture Plan 
 
 **Status: concept / pre-implementation.** This repository currently documents the idea only; it does not contain a working application, backend, frontend, or tests. Do not treat it as a deployed or functioning product.
 
